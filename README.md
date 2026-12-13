@@ -1,0 +1,2 @@
+# Settingsheade
+Hra
